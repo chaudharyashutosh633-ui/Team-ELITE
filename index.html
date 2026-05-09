@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PaperVault</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav>
+
+    <div class="logo">
+      PaperVault
+    </div>
+
+    <ul class="desktop-menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Papers</a></li>
+      <li><a href="#">Notes</a></li>
+      <li><a href="#">Syllabus</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- 3 Dot Menu -->
+
+    <div class="menu-icon" id="menuIcon">
+      <i class="fa-solid fa-ellipsis-vertical"></i>
+    </div>
+
+    <!-- Popup Menu -->
+
+    <div class="popup-menu" id="popupMenu">
+
+      <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+
+      <a href="#"><i class="fa-solid fa-upload"></i> Upload Papers</a>
+
+      <a href="#"><i class="fa-solid fa-note-sticky"></i> Notes</a>
+
+      <a href="#"><i class="fa-solid fa-file"></i> Syllabus</a>
+
+      <a href="#"><i class="fa-solid fa-circle-info"></i> About</a>
+
+      <a href="#"><i class="fa-solid fa-phone"></i> Contact</a>
+
+      <a href="#" id="darkModeToggle">
+        <i class="fa-solid fa-moon"></i> Dark Mode
+      </a>
+
+    </div>
+
+  </nav>
+
+  <!-- Hero -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>
+        Student Digital Library
+      </h1>
+
+      <p>
+        Access Previous Year Papers, Notes, Assignments,
+        Syllabus and Study Materials — all in one place.
+      </p>
+
+      <div class="buttons">
+
+        <button class="btn">
+          Explore Papers
+        </button>
+
+        <button class="btn secondary">
+          Upload Notes
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+
+    </div>
+
+  </section>
+
+  <!-- Course Selector -->
+
+  <section class="course-section">
+
+    <h2>
+      Select Your Course
+    </h2>
+
+    <div class="course-container">
+
+      <div class="selector-card">
+
+        <label>
+          Select Year
+        </label>
+
+        <select id="yearSelect">
+
+          <option>1st Year</option>
+
+          <option>2nd Year</option>
+
+          <option>3rd Year</option>
+
+          <option>4th Year</option>
+
+        </select>
+
+      </div>
+
+      <div class="selector-card">
+
+        <label>
+          Select Branch
+        </label>
+
+        <select id="branchSelect">
+
+          <option value="">Choose Branch</option>
+
+          <option value="CSE">CSE</option>
+
+          <option value="IT">IT</option>
+
+          <option value="ECE">ECE</option>
+
+          <option value="Electrical">Electrical</option>
+
+          <option value="Mechanical">Mechanical</option>
+
+          <option value="Civil">Civil</option>
+
+        </select>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Subjects -->
+
+  <section class="subjects-section">
+
+    <h2>
+      Subjects
+    </h2>
+
+    <div class="subjects-container" id="subjectsContainer">
+
+    </div>
+
+  </section>
+
+  <!-- Search -->
+
+  <section class="search-box">
+
+    <h2>
+      Search Materials
+    </h2>
+
+    <div class="search-container">
+
+      <input type="text" placeholder="Search Subject">
+
+      <select>
+        <option>Semester</option>
+        <option>Semester 1</option>
+        <option>Semester 2</option>
+      </select>
+
+      <select>
+        <option>Year</option>
+        <option>2025</option>
+        <option>2024</option>
+      </select>
+
+      <button>
+        Search
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Features -->
+
+  <section class="features">
+
+    <h2>
+      Student Features
+    </h2>
+
+    <div class="feature-grid">
+
+      <div class="card">
+        <i class="fa-solid fa-book"></i>
+        <h3>Question Papers</h3>
+        <p>Download previous year papers instantly.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-note-sticky"></i>
+        <h3>Lecture Notes</h3>
+        <p>Access handwritten and PDF notes.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-file-lines"></i>
+        <h3>Last Year Papers</h3>
+        <p>Access previous year university papers easily.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-file"></i>
+        <h3>Syllabus</h3>
+        <p>Get updated semester syllabus quickly.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Papers -->
+
+  <section class="papers">
+
+    <h2>
+      Latest Question Papers
+    </h2>
+
+    <div class="table-container">
+
+      <table>
+
+        <tr>
+          <th>Subject</th>
+          <th>Year</th>
+          <th>Semester</th>
+          <th>Download</th>
+        </tr>
+
+        <tr>
+          <td>Mathematics</td>
+          <td>2025</td>
+          <td>Semester 1</td>
+          <td><button>Download</button></td>
+        </tr>
+
+        <tr>
+          <td>Computer Science</td>
+          <td>2024</td>
+          <td>Semester 2</td>
+          <td><button>Download</button></td>
+        </tr>
+
+        <tr>
+          <td>Physics</td>
+          <td>2023</td>
+          <td>Semester 1</td>
+          <td><button>Download</button></td>
+        </tr>
+
+      </table>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>
+      © 2026 PaperVault | Frontend Hackathon
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
